@@ -1,0 +1,31 @@
+Buckets Analysis
+
+[hora]
+8: -0.3568
+9: -0.3775
+10: -0.4123
+11: -0.5677
+12: -0.3224
+13: -0.0729
+14: 0.3052
+15: -0.0874
+
+[volatilidad]
+alto: -0.0764
+bajo: -0.5043
+medio: -0.0170
+
+[regimen]
+lateral: -0.1997
+
+[impetus]
+range_play: -0.1997
+
+[salida]
+stop_loss: -1.1178
+take_profit: 3.4940
+
+[activo]
+BNBUSDT: -0.6552
+BTCUSDT: -0.1892
+ETHUSDT: 0.0107

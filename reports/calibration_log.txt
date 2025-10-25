@@ -1,0 +1,28 @@
+Calibration Run @ 2025-10-24T14:53:39.400654
+Symbol: BTCUSDT | Period: 2025-07-26 -> 2025-10-24
+
+Strategy Parameters:
+  MomentumScalping: {"adx_period": 14, "adx_threshold": 30.0, "atr_period": 10, "atr_take_profit_multiplier": 3.0, "bollinger_window": 20, "macd_fast": 8, "macd_signal": 5, "macd_slow": 21, "profit_target_pct": 0.0, "rsi_momentum": 50.0, "rsi_overbought": 68.0, "rsi_oversold": 32.0, "rsi_period": 5, "stop_loss_pct": 0.0, "stop_multiplier": 2.0, "supertrend_multiplier": 3.0, "supertrend_period": 10, "volume_multiplier": 1.5, "volume_sma_period": 20}
+  MeanReversion: {"atr_stop_multiplier": 2.0, "bb_period": 10, "bb_std": 1.5, "profit_target_atr_multiplier": 3.5, "rsi_overbought": 80.0, "rsi_oversold": 20.0, "rsi_period": 7, "volume_multiplier": 1.5}
+
+Aggregated Performance:
+  Total Trades: 36
+  Win Rate %: 13.89
+  Profit Factor: 0.11
+  Sharpe Ratio: -13.85
+  Expectancy: -1.30
+  Fill Rate %: 100.00
+  Stop-Loss Exit %: 83.33
+
+Summary Metrics:
+{
+  "sharpe_ratio": -13.85096004859247,
+  "profit_factor": 0.1140717646157348,
+  "max_drawdown": 0.006133928010653289,
+  "expectancy": -1.3049759813875519,
+  "fill_rate_pct": 100.0,
+  "slippage_pct": 0.02,
+  "total_trades": 36,
+  "win_rate": 0.1388888888888889,
+  "win_rate_pct": 13.88888888888889
+}

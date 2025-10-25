@@ -1,0 +1,43 @@
+{
+  "backtest_info": {
+    "symbol": "BTCUSDT",
+    "period": "2025-09-21 to 2025-10-21",
+    "duration_days": 30,
+    "total_bars": 42840,
+    "initial_balance": 10000.0
+  },
+  "strategies": [
+    {
+      "strategy": "BreakoutCompression",
+      "description": "Volatility breakout with BB compression",
+      "total_trades": 28,
+      "win_rate": 28.57142857142857,
+      "total_pnl": -13.106866588750197,
+      "roi_pct": -0.1310686658875784,
+      "sharpe_ratio": -0.2670993440204749,
+      "sortino_ratio": -0.29652823333308304,
+      "max_drawdown_pct": 0.1568946789448637,
+      "profit_factor": 0.5837822044249374,
+      "expectancy": -0.4681023781696497,
+      "expectancy_interpretation": "Poor - Small negative expectancy",
+      "avg_trade_duration_minutes": 1428.0714285714287,
+      "report_file": "reports/BreakoutCompression_30days_20251020_193012.json"
+    },
+    {
+      "strategy": "MeanReversion",
+      "description": "RSI mean reversion strategy",
+      "total_trades": 30,
+      "win_rate": 33.33333333333333,
+      "total_pnl": -8.498252582640658,
+      "roi_pct": -0.08498252582643545,
+      "sharpe_ratio": -0.15486708744970207,
+      "sortino_ratio": -0.17940671910110426,
+      "max_drawdown_pct": 0.11287681720796738,
+      "profit_factor": 0.7301351651034546,
+      "expectancy": -0.2832750860880223,
+      "expectancy_interpretation": "Poor - Small negative expectancy",
+      "avg_trade_duration_minutes": 1332.2666666666667,
+      "report_file": "reports/MeanReversion_30days_20251020_194345.json"
+    }
+  ]
+}

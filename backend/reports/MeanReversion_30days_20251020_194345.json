@@ -1,0 +1,360 @@
+{
+  "summary": {
+    "strategy": "MeanReversion",
+    "symbol": "BTCUSDT",
+    "period": "2025-09-21 to 2025-10-20",
+    "duration_days": 29,
+    "initial_balance": 10000.0,
+    "final_balance": 9991.501747417356,
+    "total_pnl": -8.498252582640658,
+    "roi_pct": -0.08498252582643545,
+    "annualized_return": -1.069607652643067,
+    "total_trades": 30,
+    "win_rate": 33.33333333333333,
+    "profit_factor": 0.7301351651034546,
+    "max_drawdown_pct": 0.11287681720796738
+  },
+  "returns_analysis": {
+    "avg_return": -0.28327508608802193,
+    "median_return": -1.5982155682269295,
+    "std_deviation": 1.8283336702722173,
+    "percentile_25": -1.6005354154942621,
+    "percentile_75": 2.2978820768390653,
+    "total_wins": 22.992521626227738,
+    "total_losses": 31.4907742088684,
+    "avg_win": 2.299252162622774,
+    "avg_loss": 1.57453871044342,
+    "win_loss_ratio": 0.7301351651034546,
+    "largest_win": 2.3015445480912393,
+    "largest_loss": -1.6014324193001945
+  },
+  "risk_analysis": {
+    "max_drawdown": 11.290833897703124,
+    "max_drawdown_pct": 0.11287681720796738,
+    "value_at_risk_95": -1.6013994390674564,
+    "conditional_var_95": -1.6014324193001945,
+    "ulcer_index": 0.11287681720796738,
+    "downside_deviation": 0.11008800751976294,
+    "max_consecutive_losses": 5,
+    "recovery_factor": 0.7526682847021108
+  },
+  "trade_distribution": {
+    "distribution": {
+      "< -500": 0,
+      "-500 to -200": 0,
+      "-200 to -100": 0,
+      "-100 to -50": 0,
+      "-50 to 0": 20,
+      "0 to 50": 10,
+      "50 to 100": 0,
+      "100 to 200": 0,
+      "200 to 500": 0,
+      "> 500": 0
+    },
+    "skewness": 0.7758902165937938,
+    "kurtosis": -1.5015454876489385
+  },
+  "time_analysis": {
+    "avg_duration_minutes": 1332.2666666666667,
+    "min_duration_minutes": 1.0,
+    "max_duration_minutes": 4995.0,
+    "trades_by_hour": {
+      "3": {
+        "count": 2,
+        "total_pnl": -3.199327775422275
+      },
+      "0": {
+        "count": 2,
+        "total_pnl": 0.7023057123961316
+      },
+      "17": {
+        "count": 1,
+        "total_pnl": -1.6013208853398933
+      },
+      "14": {
+        "count": 1,
+        "total_pnl": 2.2978820768390653
+      },
+      "8": {
+        "count": 2,
+        "total_pnl": -3.1993288680743293
+      },
+      "9": {
+        "count": 2,
+        "total_pnl": -3.1999031166954577
+      },
+      "18": {
+        "count": 1,
+        "total_pnl": 2.2976741627126436
+      },
+      "10": {
+        "count": 4,
+        "total_pnl": 1.3998138147460555
+      },
+      "4": {
+        "count": 2,
+        "total_pnl": -3.1995513991559594
+      },
+      "12": {
+        "count": 2,
+        "total_pnl": 4.601498668319534
+      },
+      "15": {
+        "count": 1,
+        "total_pnl": 2.297949787737955
+      },
+      "16": {
+        "count": 1,
+        "total_pnl": -1.5990631987376103
+      },
+      "1": {
+        "count": 2,
+        "total_pnl": -2.695931991241636
+      },
+      "5": {
+        "count": 1,
+        "total_pnl": -1.6009671755651116
+      },
+      "11": {
+        "count": 2,
+        "total_pnl": -3.1985747143514907
+      },
+      "2": {
+        "count": 2,
+        "total_pnl": -3.198463648235132
+      },
+      "23": {
+        "count": 1,
+        "total_pnl": 2.3004609938983456
+      },
+      "6": {
+        "count": 1,
+        "total_pnl": 2.296594973528508
+      }
+    }
+  },
+  "expectancy": {
+    "expectancy": -0.2832750860880223,
+    "expectancy_ratio": -0.17990988993103044,
+    "interpretation": "Poor - Small negative expectancy"
+  },
+  "ratios": {
+    "sharpe_ratio": -0.15486708744970207,
+    "sortino_ratio": -0.17940671910110426,
+    "calmar_ratio": -9.475884234687701,
+    "sterling_ratio": -0.10576690213636047,
+    "profit_to_drawdown": 0.7526682847021108
+  },
+  "equity_curve": [
+    {
+      "timestamp": 1758520740000,
+      "datetime": "2025-09-21T23:59:00",
+      "balance": 9998.401207640072,
+      "pnl": -1.5987923599280132,
+      "trade_number": 1
+    },
+    {
+      "timestamp": 1758820800000,
+      "datetime": "2025-09-25T11:20:00",
+      "balance": 10000.702752188163,
+      "pnl": 2.3015445480912393,
+      "trade_number": 2
+    },
+    {
+      "timestamp": 1759090920000,
+      "datetime": "2025-09-28T14:22:00",
+      "balance": 9999.101431302823,
+      "pnl": -1.6013208853398933,
+      "trade_number": 3
+    },
+    {
+      "timestamp": 1759155000000,
+      "datetime": "2025-09-29T08:10:00",
+      "balance": 10001.399313379661,
+      "pnl": 2.2978820768390653,
+      "trade_number": 4
+    },
+    {
+      "timestamp": 1759308000000,
+      "datetime": "2025-10-01T02:40:00",
+      "balance": 9999.797880960361,
+      "pnl": -1.6014324193001945,
+      "trade_number": 5
+    },
+    {
+      "timestamp": 1759363440000,
+      "datetime": "2025-10-01T18:04:00",
+      "balance": 9998.196704963759,
+      "pnl": -1.6011759966024093,
+      "trade_number": 6
+    },
+    {
+      "timestamp": 1759506360000,
+      "datetime": "2025-10-03T09:46:00",
+      "balance": 10000.494379126472,
+      "pnl": 2.2976741627126436,
+      "trade_number": 7
+    },
+    {
+      "timestamp": 1759639740000,
+      "datetime": "2025-10-04T22:49:00",
+      "balance": 10002.79258131506,
+      "pnl": 2.2982021885871027,
+      "trade_number": 8
+    },
+    {
+      "timestamp": 1759656600000,
+      "datetime": "2025-10-05T03:30:00",
+      "balance": 10001.193342479364,
+      "pnl": -1.5992388356951077,
+      "trade_number": 9
+    },
+    {
+      "timestamp": 1759756200000,
+      "datetime": "2025-10-06T07:10:00",
+      "balance": 9999.591943040297,
+      "pnl": -1.6013994390674564,
+      "trade_number": 10
+    },
+    {
+      "timestamp": 1759846080000,
+      "datetime": "2025-10-07T08:08:00",
+      "balance": 9997.993215920204,
+      "pnl": -1.5987271200930484,
+      "trade_number": 11
+    },
+    {
+      "timestamp": 1759932060000,
+      "datetime": "2025-10-08T08:01:00",
+      "balance": 9996.392328888076,
+      "pnl": -1.6008870321274646,
+      "trade_number": 12
+    },
+    {
+      "timestamp": 1760021220000,
+      "datetime": "2025-10-09T08:47:00",
+      "balance": 9994.79411331985,
+      "pnl": -1.5982155682269295,
+      "trade_number": 13
+    },
+    {
+      "timestamp": 1760115480000,
+      "datetime": "2025-10-10T10:58:00",
+      "balance": 9997.094827546363,
+      "pnl": 2.300714226513347,
+      "trade_number": 14
+    },
+    {
+      "timestamp": 1760129760000,
+      "datetime": "2025-10-10T14:56:00",
+      "balance": 9999.396071377178,
+      "pnl": 2.3012438308145473,
+      "trade_number": 15
+    },
+    {
+      "timestamp": 1760131080000,
+      "datetime": "2025-10-10T15:18:00",
+      "balance": 10001.694021164916,
+      "pnl": 2.297949787737955,
+      "trade_number": 16
+    },
+    {
+      "timestamp": 1760167260000,
+      "datetime": "2025-10-11T01:21:00",
+      "balance": 10000.09495796618,
+      "pnl": -1.5990631987376103,
+      "trade_number": 17
+    },
+    {
+      "timestamp": 1760178060000,
+      "datetime": "2025-10-11T04:21:00",
+      "balance": 9998.493734401358,
+      "pnl": -1.6012235648209339,
+      "trade_number": 18
+    },
+    {
+      "timestamp": 1760285040000,
+      "datetime": "2025-10-12T10:04:00",
+      "balance": 9996.892767225792,
+      "pnl": -1.6009671755651116,
+      "trade_number": 19
+    },
+    {
+      "timestamp": 1760422920000,
+      "datetime": "2025-10-14T00:22:00",
+      "balance": 9995.294471647867,
+      "pnl": -1.5982955779260175,
+      "trade_number": 20
+    },
+    {
+      "timestamp": 1760495400000,
+      "datetime": "2025-10-14T20:30:00",
+      "balance": 9993.694016740928,
+      "pnl": -1.6004549069384164,
+      "trade_number": 21
+    },
+    {
+      "timestamp": 1760607240000,
+      "datetime": "2025-10-16T03:34:00",
+      "balance": 9995.994477734826,
+      "pnl": 2.3004609938983456,
+      "trade_number": 22
+    },
+    {
+      "timestamp": 1760624220000,
+      "datetime": "2025-10-16T08:17:00",
+      "balance": 9994.396325774738,
+      "pnl": -1.5981519600885028,
+      "trade_number": 23
+    },
+    {
+      "timestamp": 1760630160000,
+      "datetime": "2025-10-16T09:56:00",
+      "balance": 9992.798429325963,
+      "pnl": -1.597896448774135,
+      "trade_number": 24
+    },
+    {
+      "timestamp": 1760688240000,
+      "datetime": "2025-10-17T02:04:00",
+      "balance": 9995.098684163468,
+      "pnl": 2.3002548375049874,
+      "trade_number": 25
+    },
+    {
+      "timestamp": 1760696520000,
+      "datetime": "2025-10-17T04:22:00",
+      "balance": 9993.50067542217,
+      "pnl": -1.5980087412967157,
+      "trade_number": 26
+    },
+    {
+      "timestamp": 1760867280000,
+      "datetime": "2025-10-19T03:48:00",
+      "balance": 9995.797270395698,
+      "pnl": 2.296594973528508,
+      "trade_number": 27
+    },
+    {
+      "timestamp": 1760893620000,
+      "datetime": "2025-10-19T11:07:00",
+      "balance": 9994.196734980203,
+      "pnl": -1.6005354154942621,
+      "trade_number": 28
+    },
+    {
+      "timestamp": 1760937600000,
+      "datetime": "2025-10-19T23:20:00",
+      "balance": 9992.596455843777,
+      "pnl": -1.600279136425473,
+      "trade_number": 29
+    },
+    {
+      "timestamp": 1761009360000,
+      "datetime": "2025-10-20T19:16:00",
+      "balance": 9991.501747417356,
+      "pnl": -1.0947084264207023,
+      "trade_number": 30
+    }
+  ]
+}

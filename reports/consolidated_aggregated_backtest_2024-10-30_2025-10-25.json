@@ -1,0 +1,268 @@
+{
+  "symbols_tested": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "BNBUSDT"
+  ],
+  "period": {
+    "start": "2024-10-30",
+    "end": "2025-10-25"
+  },
+  "timestamp": "2025-10-25T05:51:26.822772",
+  "results": {
+    "BTCUSDT": {
+      "symbol": "BTCUSDT",
+      "period": {
+        "start": "2024-10-30",
+        "end": "2025-10-25"
+      },
+      "timestamp": "2025-10-25T05:08:16.524095",
+      "metrics": {
+        "sharpe_ratio": -1.5236200750019493,
+        "profit_factor": 0.7630816430701295,
+        "max_drawdown": 0.012926761026377789,
+        "expectancy": -0.1893313939406719,
+        "fill_rate_pct": 100.0,
+        "slippage_pct": 0.02,
+        "total_trades": 190,
+        "win_rate": 0.2736842105263158,
+        "win_rate_pct": 27.368421052631582
+      },
+      "results": {
+        "individual": {
+          "MomentumScalping": {
+            "total_trades": 121,
+            "win_rate": 0.0,
+            "total_pnl": 0.0,
+            "final_balance": 10000.0,
+            "sharpe_ratio": 0.0,
+            "max_drawdown": 0.0,
+            "signals_analyzed": 121
+          },
+          "MeanReversion": {
+            "total_trades": 144,
+            "win_rate": 0.0,
+            "total_pnl": 0.0,
+            "final_balance": 10000.0,
+            "sharpe_ratio": 0.0,
+            "max_drawdown": 0.0,
+            "signals_analyzed": 144
+          }
+        },
+        "aggregated": {
+          "total_trades": 190,
+          "total_signals": 190,
+          "filled_trades": 190,
+          "fill_rate_pct": 100.0,
+          "win_rate": 0.2736842105263158,
+          "win_rate_pct": 27.368421052631582,
+          "total_pnl": -35.972964848727706,
+          "final_balance": 9888.574647144795,
+          "sharpe_ratio": -1.5236200750019493,
+          "max_drawdown": 0.012926761026377789,
+          "profit_factor": 0.7630816430701295,
+          "expectancy": -0.1893313939406719,
+          "slippage_pct": 0.02
+        },
+        "comparison": {
+          "best_individual_strategy": "MomentumScalping",
+          "aggregated_vs_best": {
+            "sharpe_ratio_diff": -1.5236200750019493,
+            "profit_factor_diff": -0.2369183569298705,
+            "win_rate_diff": 0.2736842105263158,
+            "expectancy_diff": -0.1893313939406719,
+            "max_drawdown_diff": -0.012926761026377789
+          },
+          "improvement_metrics": {
+            "sharpe_ratio": -1.5236200750019493,
+            "profit_factor": 0.7630816430701295,
+            "win_rate": 0.2736842105263158,
+            "expectancy": -0.1893313939406719,
+            "max_drawdown": 0.012926761026377789,
+            "total_trades": 190
+          }
+        }
+      },
+      "aggregated_signal_count": 190,
+      "individual_strategy_trade_counts": {
+        "MomentumScalping": 121,
+        "MeanReversion": 144
+      },
+      "notes": "Detailed trade breakdown omitted to keep QA artifacts lightweight"
+    },
+    "ETHUSDT": {
+      "symbol": "ETHUSDT",
+      "period": {
+        "start": "2024-10-30",
+        "end": "2025-10-25"
+      },
+      "timestamp": "2025-10-25T05:31:33.038605",
+      "metrics": {
+        "sharpe_ratio": 0.06527685224063762,
+        "profit_factor": 1.0094271432350685,
+        "max_drawdown": 0.010576856900106577,
+        "expectancy": 0.010794321228194237,
+        "fill_rate_pct": 100.0,
+        "slippage_pct": 0.02,
+        "total_trades": 166,
+        "win_rate": 0.3373493975903614,
+        "win_rate_pct": 33.734939759036145
+      },
+      "results": {
+        "individual": {
+          "MomentumScalping": {
+            "total_trades": 75,
+            "win_rate": 0.0,
+            "total_pnl": 0.0,
+            "final_balance": 10000.0,
+            "sharpe_ratio": 0.0,
+            "max_drawdown": 0.0,
+            "signals_analyzed": 75
+          },
+          "MeanReversion": {
+            "total_trades": 161,
+            "win_rate": 0.0,
+            "total_pnl": 0.0,
+            "final_balance": 10000.0,
+            "sharpe_ratio": 0.0,
+            "max_drawdown": 0.0,
+            "signals_analyzed": 161
+          }
+        },
+        "aggregated": {
+          "total_trades": 166,
+          "total_signals": 166,
+          "filled_trades": 166,
+          "fill_rate_pct": 100.0,
+          "win_rate": 0.3373493975903614,
+          "win_rate_pct": 33.734939759036145,
+          "total_pnl": 1.7918573238802127,
+          "final_balance": 9935.870758197918,
+          "sharpe_ratio": 0.06527685224063762,
+          "max_drawdown": 0.010576856900106577,
+          "profit_factor": 1.0094271432350685,
+          "expectancy": 0.010794321228194237,
+          "slippage_pct": 0.02
+        },
+        "comparison": {
+          "best_individual_strategy": "MomentumScalping",
+          "aggregated_vs_best": {
+            "sharpe_ratio_diff": 0.06527685224063762,
+            "profit_factor_diff": 0.009427143235068547,
+            "win_rate_diff": 0.3373493975903614,
+            "expectancy_diff": 0.010794321228194237,
+            "max_drawdown_diff": -0.010576856900106577
+          },
+          "improvement_metrics": {
+            "sharpe_ratio": 0.06527685224063762,
+            "profit_factor": 1.0094271432350685,
+            "win_rate": 0.3373493975903614,
+            "expectancy": 0.010794321228194237,
+            "max_drawdown": 0.010576856900106577,
+            "total_trades": 166
+          }
+        }
+      },
+      "aggregated_signal_count": 166,
+      "individual_strategy_trade_counts": {
+        "MomentumScalping": 75,
+        "MeanReversion": 161
+      },
+      "notes": "Detailed trade breakdown omitted to keep QA artifacts lightweight"
+    },
+    "BNBUSDT": {
+      "symbol": "BNBUSDT",
+      "period": {
+        "start": "2024-10-30",
+        "end": "2025-10-25"
+      },
+      "timestamp": "2025-10-25T05:51:26.579589",
+      "metrics": {
+        "sharpe_ratio": -4.519278977026128,
+        "profit_factor": 0.5020317205648576,
+        "max_drawdown": 0.009156101235385579,
+        "expectancy": -0.655179797649806,
+        "fill_rate_pct": 100.0,
+        "slippage_pct": 0.02,
+        "total_trades": 81,
+        "win_rate": 0.2839506172839506,
+        "win_rate_pct": 28.39506172839506
+      },
+      "results": {
+        "individual": {
+          "MomentumScalping": {
+            "total_trades": 16,
+            "win_rate": 0.0,
+            "total_pnl": 0.0,
+            "final_balance": 10000.0,
+            "sharpe_ratio": 0.0,
+            "max_drawdown": 0.0,
+            "signals_analyzed": 16
+          },
+          "MeanReversion": {
+            "total_trades": 112,
+            "win_rate": 0.0,
+            "total_pnl": 0.0,
+            "final_balance": 10000.0,
+            "sharpe_ratio": 0.0,
+            "max_drawdown": 0.0,
+            "signals_analyzed": 112
+          }
+        },
+        "aggregated": {
+          "total_trades": 81,
+          "total_signals": 81,
+          "filled_trades": 81,
+          "fill_rate_pct": 100.0,
+          "win_rate": 0.2839506172839506,
+          "win_rate_pct": 28.39506172839506,
+          "total_pnl": -53.06956360963426,
+          "final_balance": 9914.684742023275,
+          "sharpe_ratio": -4.519278977026128,
+          "max_drawdown": 0.009156101235385579,
+          "profit_factor": 0.5020317205648576,
+          "expectancy": -0.655179797649806,
+          "slippage_pct": 0.02
+        },
+        "comparison": {
+          "best_individual_strategy": "MomentumScalping",
+          "aggregated_vs_best": {
+            "sharpe_ratio_diff": -4.519278977026128,
+            "profit_factor_diff": -0.49796827943514244,
+            "win_rate_diff": 0.2839506172839506,
+            "expectancy_diff": -0.655179797649806,
+            "max_drawdown_diff": -0.009156101235385579
+          },
+          "improvement_metrics": {
+            "sharpe_ratio": -4.519278977026128,
+            "profit_factor": 0.5020317205648576,
+            "win_rate": 0.2839506172839506,
+            "expectancy": -0.655179797649806,
+            "max_drawdown": 0.009156101235385579,
+            "total_trades": 81
+          }
+        }
+      },
+      "aggregated_signal_count": 81,
+      "individual_strategy_trade_counts": {
+        "MomentumScalping": 16,
+        "MeanReversion": 112
+      },
+      "notes": "Detailed trade breakdown omitted to keep QA artifacts lightweight"
+    }
+  },
+  "summary": {
+    "total_symbols": 3,
+    "successful_tests": 3,
+    "failed_tests": 0,
+    "average_metrics": {
+      "sharpe_ratio": -1.99254073326248,
+      "profit_factor": 0.7581801689566853,
+      "win_rate": 0.2983280751335426,
+      "expectancy": -0.2779056234540946,
+      "max_drawdown": 0.010886573053956648
+    },
+    "best_performing_symbol": "ETHUSDT",
+    "worst_performing_symbol": "BNBUSDT"
+  }
+}

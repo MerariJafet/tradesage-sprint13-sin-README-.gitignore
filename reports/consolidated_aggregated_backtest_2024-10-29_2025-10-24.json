@@ -1,0 +1,181 @@
+{
+  "symbols_tested": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "BNBUSDT"
+  ],
+  "period": {
+    "start": "2024-10-29",
+    "end": "2025-10-24"
+  },
+  "timestamp": "2025-10-24T20:07:27.501271",
+  "results": {
+    "BTCUSDT": {
+      "symbol": "BTCUSDT",
+      "period": {
+        "start": "2024-10-29",
+        "end": "2025-10-24"
+      },
+      "timestamp": "2025-10-24T19:37:58.054319",
+      "metrics": {
+        "sharpe_ratio": 0.0,
+        "profit_factor": 0.0,
+        "max_drawdown": 0.0,
+        "expectancy": 0.0,
+        "fill_rate_pct": 0.0,
+        "slippage_pct": 0.0,
+        "total_trades": 0,
+        "win_rate": 0.0,
+        "win_rate_pct": 0.0
+      },
+      "results": {
+        "individual": {
+          "MomentumScalping": {
+            "total_trades": 121,
+            "win_rate": 0.0,
+            "total_pnl": 0.0,
+            "final_balance": 10000.0,
+            "sharpe_ratio": 0.0,
+            "max_drawdown": 0.0,
+            "signals_analyzed": 121
+          },
+          "MeanReversion": {
+            "total_trades": 144,
+            "win_rate": 0.0,
+            "total_pnl": 0.0,
+            "final_balance": 10000.0,
+            "sharpe_ratio": 0.0,
+            "max_drawdown": 0.0,
+            "signals_analyzed": 144
+          }
+        },
+        "aggregated": {},
+        "comparison": {
+          "best_individual_strategy": "MomentumScalping",
+          "aggregated_vs_best": {},
+          "improvement_metrics": {}
+        }
+      },
+      "aggregated_signal_count": 0,
+      "individual_strategy_trade_counts": {
+        "MomentumScalping": 121,
+        "MeanReversion": 144
+      },
+      "notes": "Detailed trade breakdown omitted to keep QA artifacts lightweight"
+    },
+    "ETHUSDT": {
+      "symbol": "ETHUSDT",
+      "period": {
+        "start": "2024-10-29",
+        "end": "2025-10-24"
+      },
+      "timestamp": "2025-10-24T19:52:48.255085",
+      "metrics": {
+        "sharpe_ratio": 0.0,
+        "profit_factor": 0.0,
+        "max_drawdown": 0.0,
+        "expectancy": 0.0,
+        "fill_rate_pct": 0.0,
+        "slippage_pct": 0.0,
+        "total_trades": 0,
+        "win_rate": 0.0,
+        "win_rate_pct": 0.0
+      },
+      "results": {
+        "individual": {
+          "MomentumScalping": {
+            "total_trades": 75,
+            "win_rate": 0.0,
+            "total_pnl": 0.0,
+            "final_balance": 10000.0,
+            "sharpe_ratio": 0.0,
+            "max_drawdown": 0.0,
+            "signals_analyzed": 75
+          },
+          "MeanReversion": {
+            "total_trades": 161,
+            "win_rate": 0.0,
+            "total_pnl": 0.0,
+            "final_balance": 10000.0,
+            "sharpe_ratio": 0.0,
+            "max_drawdown": 0.0,
+            "signals_analyzed": 161
+          }
+        },
+        "aggregated": {},
+        "comparison": {
+          "best_individual_strategy": "MomentumScalping",
+          "aggregated_vs_best": {},
+          "improvement_metrics": {}
+        }
+      },
+      "aggregated_signal_count": 0,
+      "individual_strategy_trade_counts": {
+        "MomentumScalping": 75,
+        "MeanReversion": 161
+      },
+      "notes": "Detailed trade breakdown omitted to keep QA artifacts lightweight"
+    },
+    "BNBUSDT": {
+      "symbol": "BNBUSDT",
+      "period": {
+        "start": "2024-10-29",
+        "end": "2025-10-24"
+      },
+      "timestamp": "2025-10-24T20:07:27.247554",
+      "metrics": {
+        "sharpe_ratio": 0.0,
+        "profit_factor": 0.0,
+        "max_drawdown": 0.0,
+        "expectancy": 0.0,
+        "fill_rate_pct": 0.0,
+        "slippage_pct": 0.0,
+        "total_trades": 0,
+        "win_rate": 0.0,
+        "win_rate_pct": 0.0
+      },
+      "results": {
+        "individual": {
+          "MomentumScalping": {
+            "total_trades": 16,
+            "win_rate": 0.0,
+            "total_pnl": 0.0,
+            "final_balance": 10000.0,
+            "sharpe_ratio": 0.0,
+            "max_drawdown": 0.0,
+            "signals_analyzed": 16
+          },
+          "MeanReversion": {
+            "total_trades": 111,
+            "win_rate": 0.0,
+            "total_pnl": 0.0,
+            "final_balance": 10000.0,
+            "sharpe_ratio": 0.0,
+            "max_drawdown": 0.0,
+            "signals_analyzed": 111
+          }
+        },
+        "aggregated": {},
+        "comparison": {
+          "best_individual_strategy": "MomentumScalping",
+          "aggregated_vs_best": {},
+          "improvement_metrics": {}
+        }
+      },
+      "aggregated_signal_count": 0,
+      "individual_strategy_trade_counts": {
+        "MomentumScalping": 16,
+        "MeanReversion": 111
+      },
+      "notes": "Detailed trade breakdown omitted to keep QA artifacts lightweight"
+    }
+  },
+  "summary": {
+    "total_symbols": 3,
+    "successful_tests": 3,
+    "failed_tests": 0,
+    "average_metrics": {},
+    "best_performing_symbol": null,
+    "worst_performing_symbol": "BTCUSDT"
+  }
+}

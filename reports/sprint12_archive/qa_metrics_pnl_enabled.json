@@ -1,0 +1,19 @@
+{
+  "symbol": "BNBUSDT",
+  "period": {
+    "start": "2024-10-30",
+    "end": "2025-10-25"
+  },
+  "timestamp": "2025-10-25T05:51:26.575259",
+  "metrics": {
+    "sharpe_ratio": -4.519278977026128,
+    "profit_factor": 0.5020317205648576,
+    "max_drawdown": 0.009156101235385579,
+    "expectancy": -0.655179797649806,
+    "fill_rate_pct": 100.0,
+    "slippage_pct": 0.02,
+    "total_trades": 81,
+    "win_rate": 0.2839506172839506,
+    "win_rate_pct": 28.39506172839506
+  }
+}

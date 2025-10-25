@@ -1,0 +1,19 @@
+{
+  "symbol": "BTCUSDT",
+  "period": {
+    "start": "2025-07-26",
+    "end": "2025-10-24"
+  },
+  "timestamp": "2025-10-24T14:53:39.400238",
+  "metrics": {
+    "sharpe_ratio": -13.85096004859247,
+    "profit_factor": 0.1140717646157348,
+    "max_drawdown": 0.006133928010653289,
+    "expectancy": -1.3049759813875519,
+    "fill_rate_pct": 100.0,
+    "slippage_pct": 0.02,
+    "total_trades": 36,
+    "win_rate": 0.1388888888888889,
+    "win_rate_pct": 13.88888888888889
+  }
+}
