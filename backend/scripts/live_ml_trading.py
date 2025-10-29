@@ -27,7 +27,7 @@ def load_model() -> XGBClassifier:
 async def live_trading(symbol: str = "BTCUSDT") -> None:
     model = load_model()
     uri = f"wss://fstream.binance.com/ws/{symbol.lower()}@depth10@100ms"
-    print(f"LIVE TRADING INICIADO – {symbol}")
+    print(f"LIVE TRADING INICIADO – {symbol}", flush=True)
     buffer: list[dict] = []
 
     async with websockets.connect(uri, ping_interval=20, ping_timeout=10) as ws:
@@ -89,7 +89,7 @@ async def live_trading(symbol: str = "BTCUSDT") -> None:
                 timestamp = pd.Timestamp.utcnow().strftime("%Y-%m-%d %H:%M:%S")
                 price = bar["close"]
                 imbalance_str = f"{buffer[-1]['imbalance_rt']:+.3f}"
-                print(f"[{timestamp}] SEÑAL BUY – Precio: {price:.2f} – Imbalance: {imbalance_str}")
+                print(f"[{timestamp}] SEÑAL BUY – Precio: {price:.2f} – Imbalance: {imbalance_str}", flush=True)
 
 
 def main() -> None:
