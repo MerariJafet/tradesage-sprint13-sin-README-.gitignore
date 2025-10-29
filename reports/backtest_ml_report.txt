@@ -1,0 +1,3 @@
+Trades ML: 300704
+Win Rate: 59.0%
+Expectancy: $62.10

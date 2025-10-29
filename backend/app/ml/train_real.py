@@ -23,8 +23,12 @@ def load_dataset(path: Path = DATA_PATH) -> pd.DataFrame:
     return pd.read_csv(path)
 
 
-def build_features(imbalance: float = DEFAULT_IMBALANCE, funding_rate: float = DEFAULT_FUNDING_RATE) -> pd.DataFrame:
-    df = load_dataset()
+def build_features(
+    imbalance: float = DEFAULT_IMBALANCE,
+    funding_rate: float = DEFAULT_FUNDING_RATE,
+    dataset_path: Path = DATA_PATH,
+) -> pd.DataFrame:
+    df = load_dataset(dataset_path)
     imbalance_series = pd.Series(imbalance, index=df.index)
     features = engineer_features(df, imbalance_series, funding_rate)
     non_numeric = features.select_dtypes(exclude=["number"]).columns

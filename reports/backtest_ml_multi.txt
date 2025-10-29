@@ -1,0 +1,10 @@
+
+=== ETHUSDT ===
+Trades: 13690
+Win Rate: 56.3%
+Expectancy: $2.32
+
+=== BNBUSDT ===
+Trades: 82429
+Win Rate: 54.1%
+Expectancy: $0.17
