@@ -92,20 +92,35 @@ def main():
     df['timestamp'] = pd.to_datetime(df['timestamp'], unit='ms')
     df = df.sort_values('timestamp').reset_index(drop=True)
     
+    # RESAMPLE TO 5-MINUTE BARS
+    print(f"   📊 Resampling to 5-minute bars...")
+    df = df.set_index('timestamp')
+    df_5min = df.resample('5min').agg({
+        'open': 'first',
+        'high': 'max', 
+        'low': 'min',
+        'close': 'last',
+        'volume': 'sum'
+    }).dropna()
+    df = df_5min.reset_index()
+    
     print(f"   📊 Combined total: {len(df):,} candles")
     print(f"   Period: {df['timestamp'].min()} to {df['timestamp'].max()}")
     print(f"   Days: {(df['timestamp'].max() - df['timestamp'].min()).days}")
+    print(f"   Timeframe: 5-minute bars (reduced noise)")
 
     # Create strategy
     print("\n🎯 Initializing Trailing-Only Strategy...")
     config = TrailingConfig(
-        rsi_oversold=25,
-        rsi_overbought=75,
+        rsi_oversold=25,        # RELAXED for 5-min: 20 → 25
+        rsi_overbought=75,      # RELAXED for 5-min: 80 → 75
         bb_period=15,
         stop_loss_atr_mult=1.5,
-        trailing_atr_mult=1.2,
-        trailing_activation_pct=0.15,
-        volume_multiplier=1.3
+        trailing_atr_mult=1.2,  # BACK to conservative: 1.5 → 1.2
+        trailing_activation_pct=0.15,  # BACK to conservative: 0.08 → 0.15
+        volume_multiplier=1.5,  # RELAXED for 5-min: 2.0 → 1.5
+        min_atr_filter=0.0005,  # RELAXED for 5-min: 0.0008 → 0.0005
+        bb_touch_threshold=0.008 # RELAXED for 5-min: 0.01 → 0.008
     )
 
     strategy = TrailingOnlyStrategy(config)
@@ -113,6 +128,9 @@ def main():
     print(f"   Config: RSI {config.rsi_oversold}/{config.rsi_overbought}, BB({config.bb_period},{config.bb_std})")
     print(f"   SL: {config.stop_loss_atr_mult}×ATR, Trail: {config.trailing_atr_mult}×ATR")
     print(f"   NO FIXED TAKE PROFIT ⭐")
+    print(f"   FIXED FILTERS: Volume {config.volume_multiplier}x, ATR {config.min_atr_filter*100:.1f}%, BB ±{config.bb_touch_threshold*100:.1f}%")
+    print(f"   TRAILING: Activate at {config.trailing_activation_pct:.1f}%, Distance {config.trailing_atr_mult}×ATR")
+    print(f"   TIMEFRAME: 5-minute bars (reduced noise)")
 
     # Run backtest
     print("\n🚀 Running backtest...")
