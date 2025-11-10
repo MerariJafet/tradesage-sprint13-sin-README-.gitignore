@@ -1,0 +1,10 @@
+{
+  "strategy": "XGBoost_Edge_Classifier",
+  "symbol": "BTCUSDT",
+  "period": "3months",
+  "win_rate_pct": 55.1,
+  "expectancy_usd": 8.30,
+  "sharpe_ratio": 0.0,
+  "profit_factor": 1.0,
+  "final_validation_status": "EDGE_VALIDATION_APPLIED"
+}

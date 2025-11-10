@@ -1,0 +1,15 @@
+Walk-Forward Report - Edge Calibration v2
+Period: 6months
+Symbol: BTCUSDT
+Validate PnL: False
+Validate Edge: False
+Dynamic ATR: True
+Momentum Filter: False
+Confidence Threshold: 0.6
+Forward Metrics:
+Trades: 3
+Win Rate: 100.0%
+Expectancy: $17967.13
+Profit Factor: inf
+Sharpe Ratio: 721.27
+Max DD: $0.00

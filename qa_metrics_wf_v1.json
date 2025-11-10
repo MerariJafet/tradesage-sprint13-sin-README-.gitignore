@@ -1,0 +1,29 @@
+{
+  "BTCUSDT": {
+    "total_trades": 10925,
+    "win_rate": 0.1753775743707094,
+    "profit_factor": 0.2605978088537572,
+    "sharpe": 0.1653131653118043,
+    "max_drawdown": -5.929301041962228,
+    "expectancy": -5.552574811659024,
+    "total_pnl": -60661.879817374844
+  },
+  "ETHUSDT": {
+    "total_trades": 13129,
+    "win_rate": 0.27861984918881866,
+    "profit_factor": 0.5611142518017216,
+    "sharpe": 0.021602104405269752,
+    "max_drawdown": -7.303744514978168,
+    "expectancy": -5.5234811830949395,
+    "total_pnl": -72517.78445285346
+  },
+  "BNBUSDT": {
+    "total_trades": 19150,
+    "win_rate": 0.27342036553524807,
+    "profit_factor": 0.68163238915668,
+    "sharpe": -0.1505550638752478,
+    "max_drawdown": -5.901121568411579,
+    "expectancy": -3.994557795395718,
+    "total_pnl": -76495.781781828
+  }
+}

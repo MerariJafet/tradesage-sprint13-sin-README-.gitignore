@@ -1,0 +1,26 @@
+{
+  "symbol": "BTCUSDT",
+  "period": {
+    "start": "2024-01-01",
+    "end": "2024-01-02"
+  },
+  "timestamp": "2025-10-22T18:18:22.736664",
+  "results": {
+    "individual": {},
+    "aggregated": {},
+    "comparison": {
+      "best_individual_strategy": null,
+      "aggregated_vs_best": {},
+      "improvement_metrics": {}
+    }
+  },
+  "aggregator_config": {
+    "min_confidence": 0.6,
+    "filters": {
+      "volatility": true,
+      "session": false,
+      "liquidity": false
+    },
+    "weights": {}
+  }
+}

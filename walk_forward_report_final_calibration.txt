@@ -1,0 +1,11 @@
+Walk-Forward Report with Final Calibration
+Mode: walk-forward
+Dynamic Sizing: True
+Confidence Threshold: 0.6
+Reward/Risk: 1:2.5 (TP 5ATR, SL 2ATR)
+Forward Metrics:
+Trades: 497
+Win Rate: 55.7%
+Expectancy: $4.59
+Profit Factor: 1.00
+Sharpe Ratio: 0.00

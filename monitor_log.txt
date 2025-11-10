@@ -1,0 +1,38 @@
+===== top -l 1 =====
+Processes: 486 total, 3 running, 1 stuck, 482 sleeping, 3448 threads 
+2025/10/23 19:28:57
+Load Avg: 3.48, 4.82, 5.22 
+CPU usage: 15.20% user, 17.97% sys, 66.82% idle 
+SharedLibs: 228M resident, 41M data, 45M linkedit.
+MemRegions: 598597 total, 1151M resident, 68M private, 1028M shared.
+PhysMem: 7499M used (2009M wired, 3351M compressor), 133M unused.
+VM: 248T vsize, 5225M framework vsize, 3022954(0) swapins, 3698511(0) swapouts.
+Networks: packets: 2740698/2354M in, 3409068/2792M out.
+Disks: 10509022/211G read, 4838988/112G written.
+
+
+
+===== vm_stat =====
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                4432.
+Pages active:                             71032.
+Pages inactive:                           65724.
+Pages speculative:                         4547.
+Pages throttled:                              0.
+Pages wired down:                        128286.
+Pages purgeable:                              2.
+"Translation faults":                 384377611.
+Pages copy-on-write:                    5111783.
+Pages zero filled:                    122644500.
+Pages reactivated:                    133336092.
+Pages purged:                           3481592.
+File-backed pages:                        53958.
+Anonymous pages:                          87345.
+Pages stored in compressor:             1082601.
+Pages occupied by compressor:            214386.
+Decompressions:                       149646158.
+Compressions:                         164130775.
+Pageins:                               11362561.
+Pageouts:                                265990.
+Swapins:                                3022958.
+Swapouts:                               3698511.

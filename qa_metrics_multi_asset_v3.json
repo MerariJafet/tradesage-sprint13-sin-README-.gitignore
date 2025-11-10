@@ -1,0 +1,56 @@
+{
+  "strategy": "XGBoost_Edge_Live_Simulation_v3",
+  "symbols": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "BNBUSDT"
+  ],
+  "period": "6months",
+  "latency_bars": 1,
+  "slippage_bps": 3.0,
+  "combined_metrics": {
+    "total_trades": 46158,
+    "win_rate_pct": 26.058321417739073,
+    "expectancy_usd": -0.3328353090409948,
+    "sharpe_ratio": -0.03769593251308154,
+    "profit_factor": 0.7634542159825114,
+    "max_dd_usd": 15729.433002428445,
+    "max_dd_pct": 0.0
+  },
+  "per_asset_metrics": [
+    {
+      "symbol": "BTCUSDT",
+      "confidence_threshold": 0.8,
+      "trades": 10,
+      "win_rate_pct": 0.0,
+      "expectancy_usd": -28.767500000001746,
+      "profit_factor": 0.0,
+      "sharpe_ratio": -5.667153049513959,
+      "max_dd_usd": 265.60357142858265,
+      "max_dd_pct": 0.0
+    },
+    {
+      "symbol": "ETHUSDT",
+      "confidence_threshold": 0.7,
+      "trades": 3671,
+      "win_rate_pct": 38.381912285480794,
+      "expectancy_usd": -1.7759451360858995,
+      "profit_factor": 0.8385477502565974,
+      "sharpe_ratio": -0.060048457715167446,
+      "max_dd_usd": 9776.15953671425,
+      "max_dd_pct": 3558.598031488836
+    },
+    {
+      "symbol": "BNBUSDT",
+      "confidence_threshold": 0.65,
+      "trades": 42477,
+      "win_rate_pct": 24.99941144619441,
+      "expectancy_usd": -0.2014229488933513,
+      "profit_factor": 0.6476076355270658,
+      "sharpe_ratio": -0.06810247488495048,
+      "max_dd_usd": 8934.576140142892,
+      "max_dd_pct": 0.0
+    }
+  ],
+  "final_validation_status": "LIVE_SIM_V3_VALIDATION"
+}

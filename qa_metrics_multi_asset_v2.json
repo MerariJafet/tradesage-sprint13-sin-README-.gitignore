@@ -1,0 +1,49 @@
+{
+  "strategy": "XGBoost_Edge_Multi_Asset_v2",
+  "symbols": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "BNBUSDT"
+  ],
+  "period": "6months",
+  "combined_metrics": {
+    "total_trades": 126,
+    "win_rate_pct": 100.0,
+    "expectancy_usd": 1228.019206349206,
+    "sharpe_ratio": 0.45481007804677875,
+    "profit_factor": "Infinity",
+    "max_dd_usd": 0.0
+  },
+  "per_asset_metrics": [
+    {
+      "symbol": "BTCUSDT",
+      "trades": 3,
+      "win_rate_pct": 100.0,
+      "expectancy_usd": 17967.133333333328,
+      "profit_factor": "Infinity",
+      "sharpe_ratio": 721.2730948562971,
+      "max_dd_usd": 0.0
+    },
+    {
+      "symbol": "ETHUSDT",
+      "trades": 24,
+      "win_rate_pct": 100.0,
+      "expectancy_usd": 2117.235833333333,
+      "profit_factor": "Infinity",
+      "sharpe_ratio": 240.59265883142993,
+      "max_dd_usd": 0.0
+    },
+    {
+      "symbol": "BNBUSDT",
+      "trades": 99,
+      "win_rate_pct": 100.0,
+      "expectancy_usd": 505.20565656565657,
+      "profit_factor": "Infinity",
+      "sharpe_ratio": 347.9293263560861,
+      "max_dd_usd": 0.0
+    }
+  ],
+  "dynamic_atr": true,
+  "momentum_filter": false,
+  "final_validation_status": "MULTI_ASSET_V2_CALIBRATION"
+}

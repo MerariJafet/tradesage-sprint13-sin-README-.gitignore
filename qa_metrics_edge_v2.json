@@ -1,0 +1,14 @@
+{
+  "strategy": "XGBoost_Edge_Classifier_v2",
+  "symbol": "BTCUSDT",
+  "period": "6months",
+  "win_rate_pct": 100.0,
+  "expectancy_usd": 17967.133333333328,
+  "sharpe_ratio": 721.2730948562971,
+  "profit_factor": Infinity,
+  "max_dd_usd": 0.0,
+  "trades": 3,
+  "dynamic_atr": true,
+  "momentum_filter": false,
+  "final_validation_status": "EDGE_V2_CALIBRATION"
+}

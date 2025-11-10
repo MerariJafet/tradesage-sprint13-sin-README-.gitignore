@@ -1,0 +1,15 @@
+Walk-Forward Report with Edge Validation
+Period: 3months
+Symbol: BTCUSDT
+Validate PnL: False
+Validate Edge: True
+Dynamic Sizing: False
+Confidence Threshold: 0.6
+Reward/Risk: Dynamic ATR (8/3 or 5/2)
+Momentum Filter: ADX > 25 & Volume > 1.2x SMA
+Forward Metrics:
+Trades: 490
+Win Rate: 55.1%
+Expectancy: $8.30
+Profit Factor: 1.00
+Sharpe Ratio: 0.00

@@ -1,0 +1,39 @@
+Multi-Asset Backtest Report - Edge Calibration v2
+Period: 6months
+Dynamic ATR: True
+Momentum Filter: False
+Confidence Threshold: 0.7
+
+COMBINED METRICS:
+Total Trades: 126
+Win Rate: 100.0%
+Expectancy: $1228.02
+Profit Factor: inf
+Sharpe Ratio: 0.45
+Max DD: $0.00
+
+PER-ASSET BREAKDOWN:
+
+BTCUSDT:
+  Trades: 3
+  Win Rate: 100.0%
+  Expectancy: $17967.13
+  Profit Factor: inf
+  Sharpe: 721.27
+  Max DD: $0.00
+
+ETHUSDT:
+  Trades: 24
+  Win Rate: 100.0%
+  Expectancy: $2117.24
+  Profit Factor: inf
+  Sharpe: 240.59
+  Max DD: $0.00
+
+BNBUSDT:
+  Trades: 99
+  Win Rate: 100.0%
+  Expectancy: $505.21
+  Profit Factor: inf
+  Sharpe: 347.93
+  Max DD: $0.00

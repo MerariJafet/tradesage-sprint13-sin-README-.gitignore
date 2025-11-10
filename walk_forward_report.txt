@@ -1,0 +1,7 @@
+Walk-Forward Report - 6m_train+3m_val+3m_forward
+Period: 12months
+Forward Metrics:
+Win Rate: 53.3%
+Expectancy: $32.93
+Profit Factor: 1.17
+Sharpe Ratio: 0.06

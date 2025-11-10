@@ -1,0 +1,41 @@
+Sprint 13 - Live Simulation Validation
+Period: 6months
+Latency: 1 bar
+Slippage: 3.0 bps
+Trailing Stop: Enabled
+
+COMBINED METRICS:
+Total Trades: 46158
+Win Rate: 26.1%
+Expectancy: $-0.33
+Profit Factor: 0.76
+Sharpe Ratio: -0.04
+Max DD: $15729.43 (0.00%)
+
+PER-ASSET BREAKDOWN:
+
+BTCUSDT (Confidence ≥ 80%):
+  Trades: 10
+  Win Rate: 0.0%
+  Expectancy: $-28.77
+  Profit Factor: 0.00
+  Sharpe: -5.67
+  Max DD: $265.60 (0.00%)
+
+ETHUSDT (Confidence ≥ 70%):
+  Trades: 3671
+  Win Rate: 38.4%
+  Expectancy: $-1.78
+  Profit Factor: 0.84
+  Sharpe: -0.06
+  Max DD: $9776.16 (3558.60%)
+
+BNBUSDT (Confidence ≥ 65%):
+  Trades: 42477
+  Win Rate: 25.0%
+  Expectancy: $-0.20
+  Profit Factor: 0.65
+  Sharpe: -0.07
+  Max DD: $8934.58 (0.00%)
+
+Status: REQUIRES RETRAINING

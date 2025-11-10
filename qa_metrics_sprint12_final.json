@@ -1,0 +1,10 @@
+{
+  "strategy": "XGBoost_Edge_Classifier",
+  "symbol": "BTCUSDT",
+  "period": "Backtest Period",
+  "win_rate_pct": 59.0,
+  "expectancy_usd": 62.10,
+  "sharpe_ratio": 0.13,
+  "profit_factor": 1.49,
+  "final_validation_status": "SUCCESS - ML Strategy Meets Thresholds"
+}

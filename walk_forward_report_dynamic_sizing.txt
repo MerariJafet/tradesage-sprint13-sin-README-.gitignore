@@ -1,0 +1,9 @@
+Walk-Forward Report with Dynamic Sizing
+Mode: walk-forward
+Dynamic Sizing: True
+Forward Metrics:
+Trades: 337
+Win Rate: 44.8%
+Expectancy: $-3.26
+Profit Factor: 0.98
+Sharpe Ratio: -0.00
